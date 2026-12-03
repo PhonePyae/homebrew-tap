@@ -1,8 +1,8 @@
 class Strayport < Formula
   desc "Find the dev servers you forgot about"
   homepage "https://github.com/PhonePyae/strayport"
-  url "https://github.com/PhonePyae/strayport/releases/download/v0.1.0/strayport-macos-universal.tar.gz"
-  sha256 "c4bcc95ccc8025fc0354469e50a1859baad679bb62ea1c8054eb17eec0bbc1bb"
+  url "https://github.com/PhonePyae/strayport/releases/download/v0.3.0/strayport-macos-universal.tar.gz"
+  sha256 "9120cbfd6e6ae95f9933e6d4fbe8fc652eb4061f81fdd41593323d92621790b0"
   license "MIT"
 
   depends_on :macos
